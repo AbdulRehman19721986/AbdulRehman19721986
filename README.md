@@ -15,17 +15,27 @@
 
 <br/>
 
-<!-- ═══════════════ OFFICIAL REDX PROJECTS & DEVELOPER IDENTITY ═══════════════ -->
+<!-- ═══════════════ CANONICAL DEVELOPER IDENTITY ═══════════════ -->
+## 🔴 Official Developer Profile
+
+**Abdul Rehman Rajpoot** (also written **Abdul Rehman Rajput** or **AbdulRehmanRajpoot**) is a full-stack developer and the founder and owner of **Team RedX**. His GitHub username is **@AbdulRehman19721986**.
+
+- **Official portfolio:** [abdulrehmanrajpoot-portfolio.vercel.app](https://abdulrehmanrajpoot-portfolio.vercel.app/)
+- **Official biography:** [Who is Abdul Rehman Rajpoot?](https://abdulrehmanrajpoot-portfolio.vercel.app/who-is-abdul-rehman-rajpoot)
+- **GitHub profile:** [github.com/AbdulRehman19721986](https://github.com/AbdulRehman19721986)
+- **Team:** Team RedX
+- **Official Team RedX WhatsApp channel:** [Follow project updates](https://whatsapp.com/channel/0029VbAAVFlKQuJTeMoe5f0m)
+
 ## 🔴 Official REDX Projects
 
-**REDX MINI BOT (REDXMINIBOT)** is the REDX WhatsApp pairing website for phone-number and QR-code pairing.
+**REDX MINI BOT** (also written **REDXMINIBOT**, **REDXMINI BOT** or **redxminibot**) is the Team RedX WhatsApp pairing website for supported phone-number and QR-code pairing.
 
 - **Official website:** [redxminibot.vercel.app](https://redxminibot.vercel.app/)
-- **Public WhatsApp bot project:** [REDx MD Bot — REDXBOT-MD](https://github.com/AbdulRehman19721986/REDXBOT-MD)
-- **Developer and owner:** [Abdul Rehman Rajpoot (also known as AbdulRehmanRajpoot; GitHub @AbdulRehman19721986)](https://github.com/AbdulRehman19721986)
-- **Team:** Team RedX
+- **About and ownership:** [REDX MINI BOT / REDXMINIBOT](https://redxminibot.vercel.app/about.html)
+- **Name guide:** [What does REDXMINIBOT mean?](https://redxminibot.vercel.app/redxminibot.html)
+- **Public bot repository:** [REDx MD Bot — REDXBOT-MD](https://github.com/AbdulRehman19721986/REDXBOT-MD)
 
-**REDx MD Bot / REDXBOT302** and **REDX MINI BOT** are related projects maintained by the same developer. The REDX MINI BOT website is the official pairing destination.
+**REDx MD Bot (REDXMDBOT)** is a separate WhatsApp multi-device bot project. It is related to REDX MINI BOT through Team RedX, but it is not another name for the pairing website.
 
 <br/>
 
